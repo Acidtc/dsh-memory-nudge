@@ -1,0 +1,4 @@
+# dsh-memory-nudge: 自插入
+- insert:
+    - id: memory-nudge
+      name: dsh-memory-nudge
